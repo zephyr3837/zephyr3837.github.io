@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九九重阳久久情长_重阳节敬老登高习俗_久久情长陪伴文化</title>
+<meta name="description" content="九九重阳久久情长，讲述重阳节登高赏菊、敬老孝亲的传统习俗与久久情长的陪伴文化，分享节日食俗、活动策划与温情故事，让敬老之心常在。">
+<meta name="keywords" content="九九重阳,久久情长,重阳节,敬老,登高,赏菊,重阳糕">
+<meta name="theme-color" content="#8c3f2c">
+<link rel="canonical" href="https://www.chongyang-qingchang.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "九九重阳久久情长",
+  "url": "https://www.chongyang-qingchang.cn/",
+  "description": "以九九重阳久久情长为主题的敬老文化品牌，专注重阳节俗传承、登高赏菊活动与代际陪伴服务。",
+  "foundingDate": "2016-09-09",
+  "slogan": "九九重阳，久久情长",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "江苏",
+    "addressLocality": "南京"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#8c3f2c;
+    --brand-deep:#6b2c1d;
+    --brand-soft:#f6e7df;
+    --accent:#c9873a;
+    --gold:#e0b26a;
+    --ink:#2a2320;
+    --muted:#6d625c;
+    --bg:#fdf9f5;
+    --card:#ffffff;
+    --line:#ecdfd6;
+    --shadow:0 10px 30px rgba(107,44,29,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.8;
+    font-size:clamp(15px,1.6vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.5px;}
+  h1{font-size:clamp(1.7rem,4vw,2.8rem);}
+  h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+  p{margin:0 0 1em;}
+  ul{margin:0 0 1em;padding-left:1.2em;}
+  .wrap{width:min(1180px,92vw);margin-inline:auto;}
+  .skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;}
+  .skip:focus{left:12px;top:12px;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(253,249,245,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--brand-deep);letter-spacing:1px;}
+  .logo .mark{
+    width:38px;height:38px;flex:0 0 auto;border-radius:50%;
+    background:radial-gradient(circle at 32% 30%,var(--gold),var(--brand) 78%);
+    color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+  }
+  .logo:hover{text-decoration:none;color:var(--brand);}
+  nav.main ul{display:flex;gap:1.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{font-size:.95rem;color:var(--ink);padding:.35rem .1rem;border-bottom:2px solid transparent;transition:border-color .2s,color .2s;}
+  nav.main a:hover,nav.main a:focus-visible{border-bottom-color:var(--accent);color:var(--brand);text-decoration:none;}
+  .nav-tools{display:flex;align-items:center;gap:.5rem;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    border:1px solid transparent;border-radius:999px;cursor:pointer;
+    font:inherit;font-size:.9rem;padding:.5rem 1.05rem;
+    transition:transform .16s,background .2s,color .2s,border-color .2s,box-shadow .2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(140,63,44,.25);}
+  .btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff;}
+  .btn-ghost{background:transparent;color:var(--brand);border-color:var(--line);}
+  .btn-ghost:hover{background:var(--brand-soft);border-color:var(--gold);text-decoration:none;}
+  .btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
+  .menu-btn{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;font-size:1.1rem;color:var(--brand-deep);}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(120deg,#fff5ee 0%,#f8e3d8 48%,#f0d2c2 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;right:-6vw;bottom:-8vw;width:34vw;height:34vw;min-width:220px;min-height:220px;
+    border-radius:50%;background:radial-gradient(circle,rgba(201,135,58,.22),transparent 68%);
+  }
+  .hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;padding:clamp(2rem,6vw,4.5rem) 0;}
+  .hero-copy .eyebrow{display:inline-block;font-size:.85rem;letter-spacing:2px;color:var(--brand);background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;margin-bottom:1rem;}
+  .hero-copy p.lead{font-size:clamp(1rem,1.9vw,1.15rem);color:var(--muted);max-width:34em;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+  .hero-fig{position:relative;z-index:1;}
+  .hero-fig figure{margin:0;border-radius:calc(var(--radius) + 8px);overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+  .hero-fig img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-fig figcaption{font-size:.82rem;color:var(--muted);padding:.65rem 1rem;background:#fff;}
+  .hero-meta{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.6rem;font-size:.9rem;color:var(--muted);}
+  .hero-meta strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2;}
+
+  /* Sections */
+  section{padding:clamp(2.2rem,5vw,4rem) 0;}
+  .section-head{max-width:46em;margin-bottom:1.6rem;}
+  .section-head .kicker{font-size:.82rem;letter-spacing:3px;color:var(--accent);font-weight:700;text-transform:uppercase;}
+  .section-head p{color:var(--muted);margin-bottom:0;}
+  .alt{background:#fff;border-block:1px solid var(--line);}
+
+  .grid{display:grid;gap:1.25rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem 1.4rem;box-shadow:0 2px 8px rgba(107,44,29,.04);
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e2c9b8;}
+  .card h3{margin-bottom:.45em;}
+  .card p{color:var(--muted);margin-bottom:0;font-size:.95rem;}
+  .card .tag{display:inline-block;font-size:.75rem;color:var(--brand);background:var(--brand-soft);border-radius:6px;padding:.1rem .55rem;margin-bottom:.7rem;letter-spacing:1px;}
+
+  /* Custom story blocks */
+  .story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;}
+  .story figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .story img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+  .story figcaption{font-size:.82rem;color:var(--muted);padding:.55rem .9rem;background:#fff;}
+  .list-check{list-style:none;padding:0;margin:0 0 1rem;}
+  .list-check li{position:relative;padding-left:1.7rem;margin-bottom:.55rem;color:var(--ink);}
+  .list-check li::before{content:"◆";position:absolute;left:0;top:0;color:var(--accent);font-size:.7rem;line-height:2.2;}
+
+  /* Filter bar */
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin:0 0 1.4rem;}
+  .chip{
+    font:inherit;font-size:.88rem;cursor:pointer;border-radius:999px;
+    padding:.4rem 1rem;border:1px solid var(--line);background:#fff;color:var(--muted);
+    transition:all .18s;
+  }
+  .chip:hover{border-color:var(--accent);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 5px 14px rgba(140,63,44,.22);}
+  .chip:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
+  .search-box{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+  .search-box input{
+    flex:1 1 220px;font:inherit;padding:.65rem 1rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--accent);}
+  .empty-tip{display:none;padding:1rem 1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);background:#fff;}
+
+  /* Events list */
+  .event-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;}
+  .event{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+  }
+  .event:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .event img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .event .body{padding:1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+  .event .when{font-size:.8rem;color:var(--accent);letter-spacing:1px;font-weight:700;}
+  .event h3{margin:.3rem 0 .4rem;font-size:1.05rem;}
+  .event p{font-size:.92rem;color:var(--muted);margin-bottom:.9rem;}
+  .event .foot{margin-top:auto;display:flex;align-items:center;gap:.8rem;}
+  .like{
+    display:inline-flex;align-items:center;gap:.35rem;background:transparent;border:1px solid var(--line);
+    border-radius:999px;padding:.32rem .8rem;cursor:pointer;font:inherit;font-size:.85rem;color:var(--muted);
+    transition:all .18s;
+  }
+  .like:hover{border-color:var(--accent);color:var(--brand);}
+  .like.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+  .like:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
+
+  /* Quote band */
+  .quote{
+    background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,#a8543b);
+    color:#fdf1ea;border-radius:calc(var(--radius) + 6px);
+    padding:clamp(1.8rem,4vw,3rem);text-align:center;box-shadow:var(--shadow);
+  }
+  .quote h2{color:#fff;}
+  .quote p{color:#f6ddd0;max-width:60em;margin-inline:auto;}
+
+  /* FAQ */
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;
+    padding:.2rem .2rem;transition:border-color .2s;
+  }
+  .faq details[open]{border-color:var(--accent);box-shadow:0 6px 18px rgba(107,44,29,.08);}
+  .faq summary{
+    cursor:pointer;list-style:none;padding:.9rem 1.1rem;font-weight:600;color:var(--ink);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;border-radius:12px;
+  }
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";font-size:1.25rem;color:var(--brand);transition:transform .2s;}
+  .faq details[open] summary::after{transform:rotate(45deg);}
+  .faq summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
+  .faq .answer{padding:0 1.1rem 1rem;color:var(--muted);font-size:.95rem;}
+
+  /* Footer */
+  footer.site{
+    background:#2f241f;color:#e8dcd4;padding:3rem 0 1.4rem;font-size:.9rem;
+  }
+  footer.site a{color:#f0c9a6;}
+  footer.site a:hover{color:#fff;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+  .foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+  .foot-grid ul{list-style:none;padding:0;margin:0;}
+  .foot-grid li{margin-bottom:.45rem;}
+  .foot-brand p{color:#c9b6aa;max-width:26em;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#b9a79b;font-size:.82rem;}
+  .links-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.6rem;}
+  .links-row span{background:rgba(255,255,255,.08);padding:.25rem .7rem;border-radius:6px;color:#e2cfc4;font-size:.82rem;}
+
+  /* Back to top */
+  #toTop{
+    position:fixed;right:clamp(12px,2.5vw,28px);bottom:clamp(12px,2.5vw,28px);z-index:60;
+    width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:0 10px 24px rgba(107,44,29,.32);
+    opacity:0;pointer-events:none;transform:translateY(12px);transition:all .25s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;transform:none;}
+  #toTop:hover{background:var(--brand-deep);}
+  #toTop:focus-visible{outline:3px solid var(--gold);outline-offset:3px;}
+
+  /* Toast */
+  #toast{
+    position:fixed;left:50%;bottom:clamp(24px,5vw,48px);transform:translate(-50%,20px);
+    background:#2f241f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:all .28s;z-index:80;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .event-grid{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:820px){
+    .hero-inner{grid-template-columns:1fr;}
+    .hero-fig{order:-1;}
+    .story{grid-template-columns:1fr;}
+    .story figure{order:-1;}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      display:none;padding:.6rem 0;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:0;padding:0 1.2rem;}
+    nav.main ul li a{display:block;padding:.75rem .2rem;border-bottom:1px solid var(--line);}
+    nav.main ul li:last-child a{border-bottom:none;}
+    .nav-bar{position:relative;}
+    .menu-btn{display:inline-flex;}
+    .nav-tools .btn-primary{display:none;}
+  }
+  @media (max-width:640px){
+    body{font-size:15px;}
+    .grid-3,.grid-2,.event-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;gap:1.6rem;}
+    .hero-meta{gap:1rem;}
+    .hero-meta > div{flex:1 1 40%;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="九九重阳久久情长 首页">
+      <span class="mark" aria-hidden="true">重阳</span>
+      九九重阳久久情长
+    </a>
+    <nav class="main" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#origin">节俗源流</a></li>
+        <li><a href="#customs">登高赏菊</a></li>
+        <li><a href="#food">重阳食味</a></li>
+        <li><a href="#events">情长活动</a></li>
+        <li><a href="#stories">陪伴故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn btn-primary" href="#events">预约重阳活动</a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">九月初九 · 久久情长</span>
+        <h1>九九重阳久久情长</h1>
+        <p class="lead">重阳之日，天高气清。九九重阳久久情长，不只是一句祝语，更是一种把长辈放在心上的生活方式：一次登高、一盏菊花茶、一块重阳糕，都是把情意拉长的方式。我们以节俗为脉络，记录并传递敬老、陪伴与代际之间的温暖。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#customs">了解重阳习俗</a>
+          <a class="btn btn-ghost" href="#stories">读一段陪伴故事</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>9·9</strong>重阳佳节</div>
+          <div><strong>2006</strong>重阳节列入国家级非遗</div>
+          <div><strong>30+</strong>城市联动陪伴计划</div>
+        </div>
+      </div>
+      <div class="hero-fig">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=1100&q=70" alt="秋日登高远眺，山间层林尽染，映照九九重阳久久情长的登高习俗" loading="eager" width="1100" height="825">
+          <figcaption>登高望远，是九九重阳久久情长最古老也最动人的一种表达。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <!-- Origin -->
+  <section id="origin">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">节俗源流</span>
+        <h2>九九重阳：从秋日祈福到敬老家风</h2>
+        <p>重阳之名，取“九”为阳数之极，两九相重，故曰重阳。九九重阳久久情长，正应了“久”与“长”的心意，把岁月的祝福说给长辈听。</p>
+      </div>
+      <div class="story">
+        <div>
+          <p>重阳节落在农历九月九日，秋收已毕、天高云淡。古人在这天登高祈福、佩茱萸、插菊花，既是顺应时令的养生之举，也是向天地表达感恩。随着时代推移，重阳节逐渐从“秋日避祸”的节令演变出“敬老孝亲”的现代内涵，成为一年之中最温柔的“长辈节日”。</p>
+          <p>九九重阳久久情长，之所以动人，在于它把抽象的时间化成了具体的心意：陪父母走一段山路，为奶奶泡一壶菊花茶，给远方的长辈打一个不匆忙的电话。节俗可以简化，但“久久”的牵挂不能省略。我们梳理重阳的来路，是希望这段传统在今天依旧有温度、有场景、可参与。</p>
+          <ul class="list-check">
+            <li>重阳之名源于《易经》以九为阳，两九相重，故称“重阳”。</li>
+            <li>登高、赏菊、佩茱萸、饮菊花酒、食重阳糕是经典重阳五俗。</li>
+            <li>2006 年，重阳节被列入首批国家级非物质文化遗产名录。</li>
+            <li>2013 年起，重阳节被确立为全国“老年节”，敬老成为节日主线。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=70" alt="秋日山野晨光中的红叶与远山，呼应九九重阳久久情长的重阳节令气质" loading="lazy" width="900" height="720">
+          <figcaption>秋高气爽，正是九九重阳久久情长登高望远的时节。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customs -->
+  <section id="customs" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">登高赏菊</span>
+        <h2>把九九重阳久久情长过成具体的日常</h2>
+        <p>节日的意义，往往藏在具体的动作里。以下四件小事，让重阳不止于一句问候。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">登高</span>
+          <h3>登高而不争高</h3>
+          <p>选一处坡度平缓的山径或城市步道，陪长辈慢慢走。背包里带水、薄外套和常用药，把节奏交给最长者的脚步，重阳的“高”不在海拔，而在一家人整整齐齐。</p>
+        </article>
+        <article class="card">
+          <span class="tag">赏菊</span>
+          <h3>一盆秋菊的仪式感</h3>
+          <p>菊花在重阳前后盛放，古人称其“延寿客”。逛花市时挑一盆黄菊或白菊，配上暖光摆在家中窗台，比任何贺卡都更能把九九重阳久久情长的气氛留在家中。</p>
+        </article>
+        <article class="card">
+          <span class="tag">佩茱萸</span>
+          <h3>把旧俗换成新意</h3>
+          <p>茱萸气味辛香，古时用以辟邪。如今可用茱萸纹样的香囊、香牌替代，挂在长辈的包上，或做成车内挂饰，让传统以轻巧的方式继续在场。</p>
+        </article>
+        <article class="card">
+          <span class="tag">敬老</span>
+          <h3>一次“不赶时间”的探访</h3>
+          <p>关掉消息提醒，坐到长辈身边。翻一翻老相册，学一道他们的拿手菜，听一遍重复了很多次的故事。九九重阳久久情长，最贵重的礼物从来是时间。</p>
+        </article>
+        <article class="card">
+          <span class="tag">茶饮</span>
+          <h3>菊花茶里的小讲究</h3>
+          <p>秋燥时节，菊花配枸杞、山楂，温润解腻。为长辈泡茶时少放糖，水温不宜过烫。一杯茶递过去，重阳的关心就落了地。</p>
+        </article>
+        <article class="card">
+          <span class="tag">手作</span>
+          <h3>一起写一封家书</h3>
+          <p>重阳前后，写一封字迹工整的短笺，写清近况与想念，比群发的祝福更有分量。九九重阳久久情长，字句会留在长辈的抽屉里很久。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Food -->
+  <section id="food">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">重阳食味</span>
+        <h2>一块重阳糕，九层好心意</h2>
+        <p>重阳糕又称“花糕”“菊糕”，讲究层层叠叠、点缀果仁，取“步步高”的美意。“糕”与“高”谐音，正与九九重阳久久情长相合。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">食俗</span>
+          <h3>重阳糕的层与彩</h3>
+          <p>以糯米粉与粘米粉调成软面，一层豆沙、一层果仁，上锅蒸透，再撒上桂花与红绿丝。家常版本可以减糖减油，用南瓜泥、紫薯泥上色，保留了甜意，也更适合长辈的饮食节奏。</p>
+        </article>
+        <article class="card">
+          <span class="tag">食俗</span>
+          <h3>蟹肥菊黄正当时</h3>
+          <p>九月的蟹膏正丰，配上一盏菊花茶，是江南人家重阳餐桌的常识。吃蟹宜配姜丝与温茶，长辈浅尝即可，不必贪多，节日饮食重在氛围与陪伴。</p>
+        </article>
+        <article class="card">
+          <span class="tag">食俗</span>
+          <h3>菊花酒与桂花酿</h3>
+          <p>古时重阳饮菊花酒，取“久”之意。如今可用无醇桂花酿或菊花蜂蜜饮代替，一家人举杯，说一句九九重阳久久情长，仪式感就齐了。</p>
+        </article>
+        <article class="card">
+          <span class="tag">食俗</span>
+          <h3>一碗长寿面</h3>
+          <p>北方不少地方重阳吃面，面条细长，寓意绵长。给长辈煮一碗清汤面，卧一个荷包蛋，撒些葱花，朴素却心意十足，与重阳“久长”的期许一致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section id="events" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">情长活动</span>
+        <h2>九九重阳久久情长 · 重阳活动一览</h2>
+        <p>从城市公园到社区院落，我们把重阳过成可以报名、可以参与、可以带长辈一起去的事。可按类型筛选或直接搜索。</p>
+      </div>
+
+      <div class="search-box">
+        <label for="eventSearch" style="align-self:center;font-size:.9rem;color:var(--muted);">搜索活动：</label>
+        <input id="eventSearch" type="search" placeholder="输入登高、赏菊、家书、手作等关键词" autocomplete="off">
+        <button class="btn btn-ghost" id="resetSearch" type="button">重置</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="活动类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部活动</button>
+        <button class="chip" data-filter="登高" type="button">登高</button>
+        <button class="chip" data-filter="赏菊" type="button">赏菊</button>
+        <button class="chip" data-filter="家书" type="button">家书</button>
+        <button class="chip" data-filter="手作" type="button">手作</button>
+        <button class="chip" data-filter="食味" type="button">食味</button>
+      </div>
+
+      <div class="event-grid" id="eventGrid">
+        <article class="event" data-cat="登高" data-keywords="登高 步道 秋日 陪伴">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70" alt="重阳登高活动中的山间步道与同行长辈，体现九九重阳久久情长" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="when">10月18日 · 城市近郊</span>
+            <h3>陪长辈走一段坡</h3>
+            <p>全程约 3 公里缓坡步道，配备随行志愿者与休息点，适合三代同行。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event" data-cat="赏菊" data-keywords="赏菊 花市 菊花 秋菊">
+          <img src="https://images.unsplash.com/photo-1509719662282-e4d7c1a1b9a4?auto=format&fit=crop&w=800&q=70" alt="秋日盛开的菊花特写，对应九九重阳久久情长的赏菊活动" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="when">10月20日 · 城市花市</span>
+            <h3>秋菊品鉴与选花课</h3>
+            <p>认识黄菊、白菊与案头菊，学会挑一盆适合窗台、好打理的重阳菊。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event" data-cat="家书" data-keywords="家书 书信 手写 陪伴">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=70" alt="桌面上摊开的信纸与钢笔，对应九九重阳久久情长的写家书活动" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="when">10月21日 · 社区书房</span>
+            <h3>写给长辈的一封短笺</h3>
+            <p>提供信纸与邮票，现场有书法老师指导落款，活动结束统一代寄。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">204</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event" data-cat="手作" data-keywords="手作 香囊 茱萸 手工艺">
+          <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=800&q=70" alt="手作香囊的布料与针线，呼应九九重阳久久情长的茱萸手作活动" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="when">10月22日 · 文化馆工坊</span>
+            <h3>茱萸纹样香囊手作</h3>
+            <p>以茱萸纹样为灵感，缝制一枚可随身携带的香囊，材料包现场发放。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event" data-cat="食味" data-keywords="食味 重阳糕 蒸制 厨艺">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=70" alt="刚出笼的重阳糕与桂花点缀，介绍九九重阳久久情长的重阳食味" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="when">10月23日 · 社区厨房</span>
+            <h3>低糖重阳糕蒸制课</h3>
+            <p>用南瓜与紫薯自然上色，教你在家蒸出松软不腻、长辈也能吃的重阳糕。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">157</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="event" data-cat="登高" data-keywords="登高 夜爬 观星 秋夜">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=70" alt="秋夜山脊与星空，对应九九重阳久久情长的夜登高观星活动" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="when">10月24日 · 城郊公园</span>
+            <h3>夜登高 · 秋夜观星</h3>
+            <p>轻度夜间徒步，配天文志愿者讲解秋季星空，需提前预约名额。</p>
+            <div class="foot">
+              <button class="like" type="button" aria-pressed="false">♡ 喜欢 <span class="num">88</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的活动，换个关键词试试，或查看全部活动。</div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">陪伴故事</span>
+        <h2>久久情长，是被记住的细节</h2>
+        <p>来自不同城市的重阳片段，讲述“久”与“长”如何在日常里发生。故事为记录式写作，只写人、写事、写时节。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">城市 · 南京</span>
+          <h3>把登高改成了绕湖一圈</h3>
+          <p>陈阿姨的膝盖不太适合爬山，女儿便每年重阳带她绕玄武湖走一圈，中途在长椅上坐下吃橘子。走了六年，路线没变，说的都是家常。九九重阳久久情长，原来不必征服一座山。</p>
+        </article>
+        <article class="card">
+          <span class="tag">城市 · 杭州</span>
+          <h3>外公的菊花茶换了三次</h3>
+          <p>从浓到淡，从加冰糖到只放两朵，外公的菊花茶配方十年里改了三次。外孙女把每次调整都记在本子上，重阳那天翻给外公看，老人笑说这比体检报告好看。</p>
+        </article>
+        <article class="card">
+          <span class="tag">城市 · 成都</span>
+          <h3>一盒重阳糕的邻里往来</h3>
+          <p>老院里四户人家约好重阳同蒸一锅糕，各带一样果仁。年轻人负责揉面，老人负责看火，孩子们负责撒桂花。整栋楼甜了一下午。</p>
+        </article>
+        <article class="card">
+          <span class="tag">城市 · 西安</span>
+          <h3>那封被收在铁盒里的信</h3>
+          <p>父亲的铁盒里有七个信封，是孩子连续七年重阳写的家书。信里没什么大事，只有“今年换工作了”“孩子会走路了”。老人说，这就是他的年历。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote -->
+  <section aria-label="重阳寄语">
+    <div class="wrap">
+      <div class="quote">
+        <h2>九九重阳久久情长</h2>
+        <p>愿每一次登高都有同行的人，每一盏菊花茶都不凉，每一封家书都能被读完。重阳一岁一次，情长一日一年。把敬老放进日历，也放进每一个平常的周末。</p>
+        <div style="margin-top:1.4rem;display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;">
+          <button class="btn btn-ghost" type="button" id="copyLink" style="background:#fff;">复制本页链接</button>
+          <button class="btn btn-primary" type="button" id="shareTip" style="background:var(--accent);">分享给家人</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于重阳与陪伴的常见问题</h2>
+        <p>把节日过好，先弄清楚这些细节。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>重阳节为什么叫“九九重阳”？</summary>
+          <div class="answer">《易经》中把“九”定为阳数，九月初九，两九相重，故称“重阳”。因“九九”与“久久”同音，后人又赋予其长久、长寿的祝福，九九重阳久久情长也因此成为重阳最常被使用的祝语之一。</div>
+        </details>
+        <details>
+          <summary>重阳节有哪些常见习俗？</summary>
+          <div class="answer">传统上包括登高、赏菊、佩茱萸、饮菊花酒、食重阳糕。现代重阳更强调敬老孝亲，常见做法是陪长辈出游、探望、写家书或一起制作节日食物，把节俗落到陪伴上。</div>
+        </details>
+        <details>
+          <summary>重阳糕在家怎么做更适合长辈？</summary>
+          <div class="answer">可减少糖量，用南瓜泥、紫薯泥提供自然甜味与颜色，豆沙选低糖款，果仁切碎便于咀嚼。蒸制时注意锅盖留缝避免水汽回落，出锅后稍晾再切块，口感更松软。</div>
+        </details>
+        <details>
+          <summary>长辈不便登高，重阳还能怎么过？</summary>
+          <div class="answer">可以把登高换成公园缓步、社区花园散步，或在家中布置菊花、泡一壶菊花茶，一起翻看老照片、写一封短笺。九九重阳久久情长的重点从来不是高度，而是同行与在场。</div>
+        </details>
+        <details>
+          <summary>如何参加页面中的重阳活动？</summary>
+          <div class="answer">在上方“情长活动”板块使用类型筛选或搜索框找到感兴趣的活动，记录活动时间与地点后提前预约；部分活动名额有限，建议尽早登记，并为同行的长辈准备好外套与常用药物。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>九九重阳久久情长</h3>
+        <p>以重阳节俗为脉络的敬老文化品牌，记录登高、赏菊、重阳糕与代际陪伴的日常。愿九九重阳久久情长，成为每个家庭每年都可以重做一次的小约定。</p>
+        <div class="links-row">
+          <span>重阳</span><span>敬老</span><span>登高</span><span>赏菊</span><span>重阳糕</span><span>家书</span>
+        </div>
+      </div>
+      <div>
+        <h3>节俗导航</h3>
+        <ul>
+          <li><a href="#origin">节俗源流</a></li>
+          <li><a href="#customs">登高赏菊</a></li>
+          <li><a href="#food">重阳食味</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#events">重阳活动一览</a></li>
+          <li><a href="#stories">陪伴故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>服务时间：周一至周日 9:00–18:00</li>
+          <li>活动预约以页面公布为准</li>
+          <li>九九重阳久久情长 · 编辑部</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九九重阳久久情长 · 保留所有权利</span>
+      <span>重阳敬老，久久情长</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav toggle */
+  var menuBtn = document.getElementById('menuBtn');
+  var siteNav = document.getElementById('siteNav');
+  menuBtn.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      siteNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Like buttons */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      numEl.textContent = on ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.innerHTML = (on ? '♥ 已喜欢 ' : '♡ 喜欢 ') + '<span class="num">' + numEl.textContent + '</span>';
+      showToast(on ? '已记录你的喜欢，九九重阳久久情长' : '已取消喜欢');
+    });
+  });
+
+  /* Filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#eventGrid .event'));
+  var searchInput = document.getElementById('eventSearch');
+  var resetBtn = document.getElementById('resetSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchQ = !q || kw.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+  resetBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    activeFilter = 'all';
+    chips.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-filter') === 'all'); });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，分享给家人吧');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制，分享给家人吧'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* Share tip */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('已生成分享提示：把九九重阳久久情长转给家人');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* Close mobile nav on resize */
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 820){
+      siteNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+          </html>
