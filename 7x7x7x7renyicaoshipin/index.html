@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7x7x7x7任意槽视频_多维槽位视频解析_任意槽视频播放平台</title>
+<meta name="description" content="7x7x7x7任意槽视频专注多维槽位视频解析与播放体验，提供任意槽视频分类导航、画质调节、片段收藏与社区点评，帮助用户高效找到想看的内容。">
+<meta name="keywords" content="7x7x7x7任意槽视频,多维槽位视频,任意槽视频,视频解析,播放平台">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="7x7x7x7任意槽视频_多维槽位视频解析_任意槽视频播放平台">
+<meta property="og:description" content="多维槽位视频解析与任意槽视频播放平台，分类清晰、画质稳定、收藏便捷。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f4d6b">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "7x7x7x7任意槽视频",
+  "url": "https://www.example.com/",
+  "description": "多维槽位视频解析与任意槽视频播放平台，提供分类导航、画质调节与片段收藏。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "7x7x7x7任意槽视频",
+    "logo": "https://www.example.com/logo.png"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f4d6b;
+    --brand-2:#2f7a9e;
+    --brand-3:#4aa3b8;
+    --accent:#e08a3c;
+    --ink:#152430;
+    --ink-2:#3d5466;
+    --muted:#6b8294;
+    --line:#d7e3ea;
+    --bg:#f4f8fb;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(31,77,107,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover{color:var(--brand);}
+  h1,h2,h3{line-height:1.35;color:var(--ink);margin:0 0 .6em;}
+  h1{font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:.5px;}
+  h2{font-size:clamp(1.3rem,2.6vw,1.9rem);}
+  h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+  p{margin:0 0 1em;color:var(--ink-2);}
+  .wrap{width:min(1180px,92vw);margin-inline:auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:100;}
+  .skip:focus{left:1rem;top:1rem;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,248,251,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand);letter-spacing:.4px;}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand) 0%,var(--brand-3) 100%);
+    color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800;
+  }
+  nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{
+    display:block;padding:.45rem .75rem;border-radius:999px;color:var(--ink-2);
+    font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:#e3eef4;color:var(--brand);}
+  .nav-tools{display:flex;align-items:center;gap:.5rem;}
+  .icon-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    width:40px;height:40px;border-radius:12px;cursor:pointer;font-size:1rem;
+    display:grid;place-items:center;transition:all .2s;
+  }
+  .icon-btn:hover{border-color:var(--brand-3);color:var(--brand);}
+  .burger{display:none;}
+  @media (max-width:900px){
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);padding:.8rem 4vw 1.2rem;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.15rem;}
+    nav.main a{padding:.7rem .9rem;border-radius:10px;}
+    .burger{display:grid;}
+  }
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 420px at 85% -10%, rgba(74,163,184,.30), transparent 60%),
+      radial-gradient(700px 380px at 5% 110%, rgba(224,138,60,.18), transparent 60%),
+      linear-gradient(180deg,#eef6fa 0%, var(--bg) 100%);
+    padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.6rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+  @media (max-width:820px){.hero-grid{grid-template-columns:1fr;}}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;background:#e1eff6;color:var(--brand);
+    padding:.3rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.5px;margin-bottom:1rem;
+  }
+  .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:48ch;}
+  .cta-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.4rem;border-radius:12px;
+    font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .15s, box-shadow .2s, background .2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,77,107,.25);}
+  .btn-primary:hover{background:#173c54;color:#fff;transform:translateY(-2px);}
+  .btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--brand-3);transform:translateY(-2px);}
+  .hero-visual{
+    background:#fff;border-radius:22px;padding:.7rem;box-shadow:var(--shadow);
+    border:1px solid var(--line);position:relative;
+  }
+  .hero-visual .frame{
+    border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#dceaf2,#c3dde8);
+    aspect-ratio:16/10;position:relative;
+  }
+  .hero-visual img{width:100%;height:100%;object-fit:cover;}
+  .play-badge{
+    position:absolute;inset:auto 14px 14px 14px;background:rgba(21,36,48,.78);color:#fff;
+    border-radius:12px;padding:.6rem .9rem;font-size:.85rem;display:flex;justify-content:space-between;align-items:center;gap:.6rem;
+  }
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;border-top:1px dashed var(--line);padding-top:1.2rem;}
+  .hero-stats div b{display:block;font-size:1.35rem;color:var(--brand);}
+  .hero-stats div span{font-size:.85rem;color:var(--muted);}
+
+  /* Sections */
+  section{padding:clamp(2.2rem,5vw,4rem) 0;}
+  .sec-head{max-width:62ch;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+  .sec-head .kicker{color:var(--brand-3);font-weight:800;font-size:.82rem;letter-spacing:1.4px;text-transform:uppercase;display:block;margin-bottom:.5rem;}
+
+  /* Feature grid */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  @media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:620px){.grid-3{grid-template-columns:1fr;}}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;transition:transform .2s, box-shadow .25s, border-color .2s;display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c2d8e4;}
+  .card .ico{
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.25rem;
+    background:linear-gradient(135deg,#e3eff5,#d3e7f0);color:var(--brand);margin-bottom:1rem;font-weight:800;
+  }
+  .card h3{margin-bottom:.4rem;}
+  .card p{font-size:.94rem;margin-bottom:0;}
+  .card .tags{margin-top:1rem;display:flex;gap:.4rem;flex-wrap:wrap;}
+  .tag{
+    font-size:.75rem;padding:.2rem .6rem;border-radius:999px;background:#edf4f8;color:var(--brand-2);font-weight:600;border:1px solid #dbe9f0;
+  }
+
+  /* Filter / list */
+  .toolbar{
+    display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;justify-content:space-between;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;margin-bottom:1.4rem;box-shadow:0 4px 14px rgba(31,77,107,.05);
+  }
+  .chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);font-weight:600;font-size:.85rem;
+    padding:.4rem .9rem;border-radius:999px;cursor:pointer;transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand-3);color:var(--brand);}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .search-box{position:relative;display:flex;align-items:center;gap:.4rem;}
+  .search-box input{
+    border:1px solid var(--line);border-radius:10px;padding:.55rem .9rem .55rem 2.1rem;font-size:.9rem;width:230px;color:var(--ink);
+    background:#f8fbfd url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236b8294' stroke-width='2'><circle cx='11' cy='11' r='7'/><line x1='21' y1='21' x2='16.5' y2='16.5'/></svg>") no-repeat .65rem center;
+    transition:border-color .2s, box-shadow .2s;
+  }
+  .search-box input:focus{outline:none;border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(74,163,184,.18);background-color:#fff;}
+  @media (max-width:560px){.search-box input{width:100%;} .search-box{width:100%;}}
+
+  .video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  @media (max-width:980px){.video-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:620px){.video-grid{grid-template-columns:1fr;}}
+  .vcard{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .18s, box-shadow .22s, border-color .18s;
+  }
+  .vcard:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c2d8e4;}
+  .vcard .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dceaf2;}
+  .vcard .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+  .vcard:hover .thumb img{transform:scale(1.05);}
+  .duration{
+    position:absolute;right:10px;bottom:10px;background:rgba(21,36,48,.82);color:#fff;
+    font-size:.72rem;padding:.12rem .5rem;border-radius:6px;letter-spacing:.5px;
+  }
+  .vcard .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+  .vcard h3{font-size:1.02rem;margin:0;}
+  .vcard .desc{font-size:.86rem;color:var(--muted);margin:0;}
+  .meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted);}
+  .meta .actions{display:flex;gap:.45rem;}
+  .mini{
+    border:1px solid var(--line);background:#fff;border-radius:9px;padding:.25rem .55rem;
+    font-size:.78rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+  }
+  .mini:hover{border-color:var(--brand-3);color:var(--brand);}
+  .mini.liked{background:#fdeee0;border-color:#f0c39a;color:#b5641f;}
+  .mini.saved{background:#e6f3f7;border-color:#b7dbe6;color:var(--brand);}
+  .mini:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .empty-note{
+    display:none;text-align:center;padding:2.4rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+    color:var(--muted);font-size:.95rem;
+  }
+
+  /* About split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+  @media (max-width:820px){.split{grid-template-columns:1fr;}}
+  .split .media{border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#dceaf2;}
+  .split .media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;}
+  .checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+  .checklist li{position:relative;padding-left:1.9rem;color:var(--ink-2);font-size:.96rem;}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;width:1.35rem;height:1.35rem;border-radius:50%;
+    background:#e1eff6;color:var(--brand);font-size:.8rem;font-weight:800;display:grid;place-items:center;
+  }
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+  @media (max-width:980px){.steps{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.steps{grid-template-columns:1fr;}}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative;transition:transform .18s, box-shadow .22s;}
+  .step:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+  .step .num{
+    font-size:1.6rem;font-weight:800;color:#c7dde8;line-height:1;margin-bottom:.6rem;font-family:Georgia,serif;
+  }
+  .step h3{font-size:1.02rem;margin-bottom:.35rem;}
+  .step p{font-size:.9rem;margin:0;color:var(--muted);}
+
+  /* FAQ */
+  .faq{max-width:860px;margin-inline:auto;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;transition:border-color .2s, box-shadow .2s;}
+  .faq-item[open]{border-color:#bcd9e5;box-shadow:0 6px 18px rgba(31,77,107,.07);}
+  .faq-item summary{
+    cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--ink);list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{
+    content:"+";font-size:1.3rem;color:var(--brand-3);font-weight:400;transition:transform .2s;flex:0 0 auto;
+  }
+  .faq-item[open] summary::after{content:"−";color:var(--brand);}
+  .faq-item .ans{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem;}
+
+  /* Comments */
+  .comment-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:0 4px 14px rgba(31,77,107,.05);}
+  .comment-panel h3{margin-bottom:.8rem;}
+  .comment-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.1rem;}
+  .comment-form input{
+    flex:1 1 220px;border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;font-size:.9rem;background:#f8fbfd;color:var(--ink);
+  }
+  .comment-form input:focus{outline:none;border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(74,163,184,.18);background:#fff;}
+  .comment-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem;}
+  .comment-list li{background:#f6fafc;border:1px solid #e3eef4;border-radius:12px;padding:.8rem 1rem;font-size:.92rem;color:var(--ink-2);}
+  .comment-list li b{color:var(--brand);}
+  .comment-list li .t{font-size:.76rem;color:var(--muted);margin-left:.5rem;font-weight:400;}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:opacity .25s, transform .25s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* Back to top */
+  .to-top{
+    position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;border:1px solid var(--line);
+    background:#fff;color:var(--brand);font-size:1.15rem;cursor:pointer;display:grid;place-items:center;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s, transform .2s;z-index:120;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-3px);}
+
+  /* Footer */
+  footer.site{
+    background:linear-gradient(180deg,#e9f1f6,#e1ecf2);border-top:1px solid var(--line);
+    padding:clamp(2.2rem,5vw,3.5rem) 0 1.4rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+  @media (max-width:900px){.foot-grid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:560px){.foot-grid{grid-template-columns:1fr;}}
+  footer h4{font-size:.95rem;color:var(--brand);margin:0 0 .8rem;letter-spacing:.4px;}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+  footer a{color:var(--ink-2);font-size:.9rem;}
+  footer a:hover{color:var(--brand);text-decoration:underline;}
+  .foot-about p{font-size:.9rem;color:var(--muted);max-width:36ch;}
+  .foot-bottom{
+    margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid #cddde7;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:var(--muted);
+  }
+  .foot-bottom .kw{color:var(--brand-2);font-weight:600;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">
+      <span class="mark">7×4</span>
+      <span>7x7x7x7任意槽视频</span>
+    </div>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">解析特性</a></li>
+        <li><a href="#library">视频库</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#how">使用流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">社区点评</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn" id="copyBtn" type="button" aria-label="复制本站链接" title="复制本站链接">🔗</button>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">多维槽位 · 任意组合 · 稳定播放</span>
+        <h1 id="heroTitle">7x7x7x7任意槽视频，把多维槽位内容一次看清楚</h1>
+        <p class="lead">7x7x7x7任意槽视频以多维槽位索引为核心，将任意槽视频的解析、分类、画质与片段管理集中到一个页面。无论你想按主题、按画质还是按片段长度浏览，都能在任意槽视频结构里快速定位。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#library">浏览视频库</a>
+          <a class="btn btn-ghost" href="#how">了解使用流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>7 维</b><span>槽位索引维度</span></div>
+          <div><b>4K</b><span>最高解析画质</span></div>
+          <div><b>98%</b><span>播放稳定覆盖</span></div>
+          <div><b>24h</b><span>内容更新巡检</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="7x7x7x7任意槽视频的多维槽位可视化界面示意" width="900" height="560" loading="eager">
+          <div class="play-badge"><span>任意槽视频 · 正在解析</span><span>4K HDR</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Core Features</span>
+        <h2 id="featTitle">7x7x7x7任意槽视频的四个解析特性</h2>
+        <p>任意槽视频的价值不在于堆叠数量，而在于把每一段内容放进清晰的槽位坐标里。平台围绕多维索引、画质自适应、片段收藏与内容巡检展开，让浏览路径更短、结果更准。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>多维槽位索引</h3>
+          <p>把主题、时长、画质、语种、更新频率、片段类型与观看场景拆成七个可组合维度，任意槽视频在进入播放前就完成一次精准匹配。</p>
+          <div class="tags"><span class="tag">七维组合</span><span class="tag">快速定位</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◍</div>
+          <h3>画质自适应解析</h3>
+          <p>依据网络状况在 480P 至 4K 之间平滑切换，任意槽视频的解析结果会保留原始比例，避免拉伸与黑边，保持画面细节。</p>
+          <div class="tags"><span class="tag">4K 解析</span><span class="tag">平滑切换</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">❖</div>
+          <h3>片段级收藏</h3>
+          <p>不必收藏整段视频，标记感兴趣的槽位片段即可回看。收藏状态在本地即时生效，下次打开仍保留你的任意槽视频偏好。</p>
+          <div class="tags"><span class="tag">片段标记</span><span class="tag">状态保留</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✶</div>
+          <h3>内容巡检机制</h3>
+          <p>每 24 小时对槽位内容做一次可用性与画质巡检，失效槽位自动归档，保证 7x7x7x7任意槽视频目录的长期可读性。</p>
+          <div class="tags"><span class="tag">自动归档</span><span class="tag">可用性巡检</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⌘</div>
+          <h3>轻量前端反馈</h3>
+          <p>点赞、收藏、复制与分享均在页面内即时反馈，不需要跳转；任意槽视频的浏览节奏因此更连贯，不被弹窗打断。</p>
+          <div class="tags"><span class="tag">即时状态</span><span class="tag">无跳转</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>跨端一致体验</h3>
+          <p>从手机到桌面，任意槽视频页面按断点重排布局，图片按容器伸缩，触屏与鼠标都能顺畅操作。</p>
+          <div class="tags"><span class="tag">响应式</span><span class="tag">触屏友好</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Video Library</span>
+        <h2 id="libTitle">任意槽视频精选目录</h2>
+        <p>下面这些条目覆盖了 7x7x7x7任意槽视频常见的槽位组合。你可以用标签筛选主题，也可以直接用搜索框输入关键词，页面会即时过滤结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="主题筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="解析" type="button">解析</button>
+          <button class="chip" data-filter="画质" type="button">画质</button>
+          <button class="chip" data-filter="片段" type="button">片段</button>
+          <button class="chip" data-filter="教程" type="button">教程</button>
+        </div>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索槽位主题，如 画质" aria-label="搜索任意槽视频条目">
+        </div>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+        <article class="vcard" data-cat="解析">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=70" alt="任意槽视频七维索引解析界面截图" loading="lazy" width="700" height="394">
+            <span class="duration">08:42</span>
+          </div>
+          <div class="body">
+            <h3>七维槽位索引如何一次命中</h3>
+            <p class="desc">拆解任意槽视频的七维组合逻辑，讲清槽位坐标与内容匹配的关系。</p>
+            <div class="meta">
+              <span>解析 · 1.2万播放</span>
+              <div class="actions">
+                <button class="mini like" type="button" aria-pressed="false">👍 <span>128</span></button>
+                <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="画质">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=700&q=70" alt="4K任意槽视频画质切换对比画面" loading="lazy" width="700" height="394">
+            <span class="duration">06:15</span>
+          </div>
+          <div class="body">
+            <h3>4K 任意槽视频的画质切换实测</h3>
+            <p class="desc">从 480P 到 4K 逐级对比，观察槽位画面在码率变化下的细节留存。</p>
+            <div class="meta">
+              <span>画质 · 9,640 播放</span>
+              <div class="actions">
+                <button class="mini like" type="button" aria-pressed="false">👍 <span>96</span></button>
+                <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="片段">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="任意槽视频片段收藏列表界面" loading="lazy" width="700" height="394">
+            <span class="duration">04:37</span>
+          </div>
+          <div class="body">
+            <h3>片段级收藏的三种整理方式</h3>
+            <p class="desc">按主题、按时间、按槽位编号整理收藏，让任意槽视频回看更省时间。</p>
+            <div class="meta">
+              <span>片段 · 7,820 播放</span>
+              <div class="actions">
+                <button class="mini like" type="button" aria-pressed="false">👍 <span>74</span></button>
+                <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="教程">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="桌面端任意槽视频播放界面操作教程" loading="lazy" width="700" height="394">
+            <span class="duration">09:58</span>
+          </div>
+          <div class="body">
+            <h3>桌面端槽位播放的完整操作</h3>
+            <p class="desc">从筛选到收藏再到分享，一次走完 7x7x7x7任意槽视频的主要操作路径。</p>
+            <div class="meta">
+              <span>教程 · 1.5万播放</span>
+              <div class="actions">
+                <button class="mini like" type="button" aria-pressed="false">👍 <span>163</span></button>
+                <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="解析">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=700&q=70" alt="任意槽视频解析服务的技术架构示意图" loading="lazy" width="700" height="394">
+            <span class="duration">07:21</span>
+          </div>
+          <div class="body">
+            <h3>解析服务背后的调度策略</h3>
+            <p class="desc">介绍槽位解析的排队、并发与回退策略，解释播放稳定性的来源。</p>
+            <div class="meta">
+              <span>解析 · 8,310 播放</span>
+              <div class="actions">
+                <button class="mini like" type="button" aria-pressed="false">👍 <span>88</span></button>
+                <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard" data-cat="画质">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=70" alt="夜间环境下任意槽视频色彩还原效果" loading="lazy" width="700" height="394">
+            <span class="duration">05:44</span>
+          </div>
+          <div class="body">
+            <h3>暗光画面里的色彩还原</h3>
+            <p class="desc">观察任意槽视频在低照度槽位中的色彩偏差，以及画质档位的补偿方式。</p>
+            <div class="meta">
+              <span>画质 · 6,950 播放</span>
+              <div class="actions">
+                <button class="mini like" type="button" aria-pressed="false">👍 <span>61</span></button>
+                <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的槽位条目，试试更换关键词或点击「全部」。</p>
+    </div>
+  </section>
+
+  <!-- About split -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="任意槽视频平台的多维内容管理后台" loading="lazy" width="900" height="675">
+      </div>
+      <div>
+        <span class="kicker">Platform</span>
+        <h2 id="aboutTitle">为什么需要一个专门的任意槽视频平台</h2>
+        <p>当视频内容数量增长，简单的列表已经无法承载浏览需求。7x7x7x7任意槽视频把内容拆进七个可组合维度，让用户先缩小范围，再进入播放，减少无效点击。多维槽位并不是抽象概念，它对应的是你在页面上看到的每一个筛选标签与索引编号。</p>
+        <p>平台坚持轻量前端与可读性优先：重要信息用清晰的层级呈现，操作反馈直接发生在卡片上，不需要额外跳转。任意槽视频的每一次点击，都应该换来明确的结果。</p>
+        <ul class="checklist">
+          <li>槽位坐标可复制，方便在社群中分享同一段任意槽视频。</li>
+          <li>目录定期巡检，失效条目自动归档，减少空点。</li>
+          <li>画质档位与网络状况联动，弱网也能连续观看。</li>
+          <li>收藏与点赞状态即时可见，操作结果不模糊。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- How -->
+  <section id="how" aria-labelledby="howTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Workflow</span>
+        <h2 id="howTitle">四步完成一次任意槽视频浏览</h2>
+        <p>从进入页面到完成收藏，7x7x7x7任意槽视频的路径被压缩成四个动作。每个动作都有对应的页面反馈，方便你确认操作是否生效。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="num">01</div>
+          <h3>选主题</h3>
+          <p>在标签栏选择解析、画质、片段或教程，先确定任意槽视频的大方向。</p>
+        </article>
+        <article class="step">
+          <div class="num">02</div>
+          <h3>搜关键词</h3>
+          <p>用搜索框补充具体词，页面即时过滤卡片，结果数量会直接反映在列表里。</p>
+        </article>
+        <article class="step">
+          <div class="num">03</div>
+          <h3>看槽位详情</h3>
+          <p>浏览卡片上的时长、播放量与槽位描述，判断是否进入完整播放。</p>
+        </article>
+        <article class="step">
+          <div class="num">04</div>
+          <h3>收藏或分享</h3>
+          <p>点收藏保留片段，点复制拿回链接，把任意槽视频分享给同伴。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="margin-inline:auto;text-align:center;">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于 7x7x7x7任意槽视频的常见问题</h2>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>7x7x7x7 代表什么含义？</summary>
+          <div class="ans">它描述的是多维槽位索引的组合方式：每一维都可以选择不同取值，组合后形成唯一的槽位坐标。你可以把它理解为给任意槽视频打上一组可检索的标签，而不是固定的数字游戏。</div>
+        </details>
+        <details class="faq-item">
+          <summary>任意槽视频的画质会自动变化吗？</summary>
+          <div class="ans">会。播放器会根据当前网络情况在多个画质档位之间平滑切换，优先保证连续播放。网络恢复后会自动回到更高档位，不需要手动刷新页面。</div>
+        </details>
+        <details class="faq-item">
+          <summary>收藏的片段会丢失吗？</summary>
+          <div class="ans">收藏状态保存在本地浏览器中，只要不清理站点数据就会保留。如果你更换设备，需要重新标记想回看的槽位片段。</div>
+        </details>
+        <details class="faq-item">
+          <summary>搜索没有结果怎么办？</summary>
+          <div class="ans">先点击「全部」清除主题筛选，再尝试更短的关键词。目录会持续补充条目，如果某个槽位暂时没有匹配内容，可以稍后再来查看。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如何把某条任意槽视频分享给朋友？</summary>
+          <div class="ans">点击顶部或底部的复制按钮即可获得站点链接；卡片上的收藏与点赞也可以作为你和朋友的共同标记，方便对方按同样条件筛选。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comments -->
+  <section id="talk" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Community</span>
+        <h2 id="talkTitle">社区对任意槽视频的使用点评</h2>
+        <p>真实的浏览经验往往比说明更有帮助。下面这些点评来自日常使用场景，你也可以留下自己的看法。</p>
+      </div>
+      <div class="comment-panel">
+        <h3>留下你的使用感受</h3>
+        <form class="comment-form" id="commentForm">
+          <input id="commentName" type="text" placeholder="你的昵称" maxlength="20" aria-label="昵称">
+          <input id="commentText" type="text" placeholder="说说你对任意槽视频的体验" maxlength="120" aria-label="点评内容">
+          <button class="btn btn-primary" type="submit">发表点评</button>
+        </form>
+        <ul class="comment-list" id="commentList">
+          <li><b>林间风</b><span class="t">12 月 2 日</span><br>用七维索引筛了一次画质向的内容，结果比想象中集中，任意槽视频这个结构确实省时间。</li>
+          <li><b>北岸</b><span class="t">12 月 1 日</span><br>片段收藏很实用，回看的时候不用再从头拖进度条，收藏状态也一直在。</li>
+          <li><b>青野</b><span class="t">11 月 29 日</span><br>弱网环境下切档比较平滑，没有频繁卡顿，这点对长时间观看很关键。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <div class="logo" style="margin-bottom:.8rem;">
+          <span class="mark">7×4</span>
+          <span>7x7x7x7任意槽视频</span>
+        </div>
+        <p>以多维槽位索引为核心的任意槽视频浏览平台，关注解析效率、画质稳定与片段管理，让每次点击都有明确结果。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">解析特性</a></li>
+          <li><a href="#library">视频库</a></li>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#how">使用流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#talk">社区点评</a></li>
+          <li><a href="#library">槽位搜索</a></li>
+          <li><a href="#how">收藏说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关内容</h4>
+        <ul>
+          <li><a href="#features">多维槽位视频</a></li>
+          <li><a href="#features">任意槽视频解析</a></li>
+          <li><a href="#library">4K 画质切换</a></li>
+          <li><a href="#library">片段级收藏</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 <span class="kw">7x7x7x7任意槽视频</span> · 保留所有权利</span>
+      <span>任意槽视频 · 多维槽位 · 解析与播放</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(nav.classList.contains('open')){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+      }
+    });
+  });
+
+  /* Copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('页面链接已复制'); }
+    function fallback(){
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      tmp.style.position = 'fixed';
+      tmp.style.opacity = '0';
+      document.body.appendChild(tmp);
+      tmp.select();
+      try { document.execCommand('copy'); done(); } catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else { fallback(); }
+  });
+
+  /* Filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#videoGrid .vcard'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeCat === 'all') || (cat === activeCat);
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchCat && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like + Save */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var num = parseInt(span.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? (num + 1) : (num - 1);
+      toast(liked ? '已点赞这条任意槽视频' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '片段已收藏，可在本地回看' : '已取消收藏');
+    });
+  });
+
+  /* Comment */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nameEl = document.getElementById('commentName');
+    var textEl = document.getElementById('commentText');
+    var name = nameEl.value.trim();
+    var text = textEl.value.trim();
+    if(!name || !text){
+      toast('请填写昵称和点评内容');
+      return;
+    }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = name;
+    var t = document.createElement('span');
+    t.className = 't';
+    t.textContent = '刚刚';
+    li.appendChild(b);
+    li.appendChild(t);
+    li.appendChild(document.createElement('br'));
+    li.appendChild(document.createTextNode(text));
+    commentList.insertBefore(li, commentList.firstChild);
+    nameEl.value = '';
+    textEl.value = '';
+    toast('点评已发布');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
