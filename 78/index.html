@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>78免费版在线看网页_免安装网页版观看工具_在线看视频免费入口</title>
+<meta name="description" content="78免费版在线看网页，一款免安装、免登录的网页观看工具。打开浏览器即可在线看视频与内容，支持手机电脑多端适配，加载快、分类清晰、使用说明完整。">
+<meta name="keywords" content="78免费版在线看网页,网页版观看工具,免安装在线看,在线看视频入口">
+<link rel="canonical" href="https://www.example78.com/">
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-dark:#1f3db0;
+  --brand-light:#eaf0ff;
+  --accent:#ff7a45;
+  --accent-light:#fff1ea;
+  --ink:#1b2333;
+  --ink-2:#4b566b;
+  --ink-3:#7b8598;
+  --line:#e3e8f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,61,176,.08);
+  --shadow-lg:0 16px 44px rgba(31,61,176,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 18px;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:18px;height:70px}
+.logo{font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.logo .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);display:inline-block;flex:none}
+.nav-links{display:flex;gap:4px;margin-left:auto;align-items:center}
+.nav-links a{
+  padding:9px 13px;border-radius:10px;font-size:.95rem;color:var(--ink-2);font-weight:500;transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-light);color:var(--brand-dark)}
+.nav-cta{
+  background:var(--brand);color:#fff !important;padding:10px 18px !important;border-radius:11px;font-weight:600;
+  box-shadow:0 4px 14px rgba(47,91,234,.32);transition:.22s;
+}
+.nav-cta:hover{background:var(--brand-dark)!important;transform:translateY(-1px)}
+.burger{
+  display:none;margin-left:auto;width:46px;height:42px;border:1px solid var(--line);background:#fff;
+  border-radius:11px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:900px){
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:70px;background:#fff;flex-direction:column;
+    align-items:stretch;padding:10px 4vw 20px;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;gap:4px;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 14px;font-size:1rem}
+  .nav-cta{text-align:center;margin-top:6px}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(255,122,69,.18),transparent 62%),
+    radial-gradient(760px 400px at 4% 0%,rgba(47,91,234,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:64px 0 52px;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.86rem;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:18px;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--brand)}
+h1{font-size:2.42rem;line-height:1.32;letter-spacing:-.5px;font-weight:800;margin-bottom:18px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.06rem;color:var(--ink-2);max-width:38em;margin-bottom:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:28px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 26px;border-radius:12px;font-weight:600;font-size:1rem;border:1px solid transparent;
+  cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(47,91,234,.3)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px}
+.hero-stats b{display:block;font-size:1.45rem;color:var(--brand-dark);font-weight:800;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--ink-3)}
+.hero-card{
+  background:var(--card);border-radius:20px;box-shadow:var(--shadow-lg);padding:16px;
+  border:1px solid var(--line);transform:rotate(.6deg);transition:.3s;
+}
+.hero-card:hover{transform:rotate(0) translateY(-4px)}
+.hero-card .frame{
+  border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#20305e,#3a5bd0);
+  aspect-ratio:16/10;position:relative;display:flex;align-items:flex-end;padding:18px;
+}
+.hero-card .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero-card .frame .cap{position:relative;color:#fff;font-weight:700;font-size:1.05rem;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+.hero-card .frame .badge{
+  position:absolute;top:14px;left:14px;background:rgba(255,255,255,.92);color:var(--brand-dark);
+  font-size:.76rem;font-weight:700;padding:4px 11px;border-radius:999px;
+}
+.hero-card .bar{display:flex;align-items:center;justify-content:space-between;padding:14px 6px 4px;font-size:.88rem;color:var(--ink-3)}
+.hero-card .bar strong{color:var(--ink)}
+@media(max-width:900px){
+  .hero{padding:42px 0 40px}
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  h1{font-size:1.92rem}
+  .hero-card{transform:none}
+}
+
+/* ---------- section common ---------- */
+section{padding:64px 0}
+section:nth-of-type(even){background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:720px;margin-bottom:38px}
+.sec-head .tag{
+  display:inline-block;font-size:.82rem;font-weight:700;color:var(--accent);
+  background:var(--accent-light);padding:4px 12px;border-radius:999px;margin-bottom:12px;letter-spacing:.5px;
+}
+h2{font-size:1.78rem;font-weight:800;line-height:1.4;margin-bottom:12px;letter-spacing:-.3px}
+h3{font-size:1.16rem;font-weight:700;margin-bottom:10px}
+.sec-head p{color:var(--ink-2);font-size:1rem}
+@media(max-width:640px){h2{font-size:1.42rem}section{padding:46px 0}}
+
+/* ---------- features ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.f-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;
+  box-shadow:var(--shadow);transition:.28s;
+}
+.f-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c9d7fb}
+.f-ico{
+  width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.35rem;font-weight:800;margin-bottom:16px;
+}
+.f-card:nth-child(2) .f-ico{background:var(--accent-light);color:var(--accent)}
+.f-card:nth-child(3) .f-ico{background:#e6f7f0;color:#12896a}
+.f-card:nth-child(4) .f-ico{background:#f3ecff;color:#7442d8}
+.f-card p{color:var(--ink-2);font-size:.94rem}
+@media(max-width:1024px){.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.feature-grid{grid-template-columns:1fr}}
+
+/* ---------- guide / steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:step}
+.step{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:28px 24px;position:relative;overflow:hidden}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;right:16px;top:6px;font-size:3.6rem;font-weight:800;color:var(--brand-light);line-height:1;
+}
+.step h3{position:relative}
+.step p{color:var(--ink-2);font-size:.94rem;position:relative}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+
+/* ---------- ranking list ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.9rem;font-weight:600;
+  padding:8px 18px;border-radius:999px;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,91,234,.28)}
+.search-box{display:flex;margin-left:auto;gap:8px}
+.search-box input{
+  font-family:inherit;font-size:.94rem;padding:9px 16px;border:1px solid var(--line);border-radius:999px;
+  min-width:210px;background:#fff;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,91,234,.14)}
+@media(max-width:700px){.search-box{width:100%;margin-left:0}.search-box input{flex:1;min-width:0}}
+
+.list-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.l-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.28s;box-shadow:var(--shadow);
+}
+.l-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c9d7fb}
+.l-card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dbe3f7}
+.l-card .thumb img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.l-card:hover .thumb img{transform:scale(1.06)}
+.l-card .thumb .pill{
+  position:absolute;left:12px;top:12px;background:rgba(27,35,51,.82);color:#fff;
+  font-size:.74rem;font-weight:600;padding:3px 10px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.l-card .body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+.l-card h3{font-size:1.05rem;margin-bottom:8px}
+.l-card p{color:var(--ink-2);font-size:.9rem;flex:1;margin-bottom:14px}
+.l-meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:12px}
+.like-btn{
+  display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:4px 12px;font-size:.8rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:700}
+.empty-hint{display:none;text-align:center;color:var(--ink-3);padding:40px 0;font-size:.95rem}
+.empty-hint.show{display:block}
+@media(max-width:1024px){.list-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.list-grid{grid-template-columns:1fr}}
+
+/* ---------- cases / moments ---------- */
+.moment-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:22px}
+.moment{
+  border-radius:var(--radius);overflow:hidden;position:relative;background:#fff;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:.28s;
+}
+.moment:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.moment .pic{aspect-ratio:16/10;overflow:hidden}
+.moment .pic img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.moment:hover .pic img{transform:scale(1.05)}
+.moment .txt{padding:16px 18px 20px}
+.moment .txt h3{font-size:1rem;margin-bottom:6px}
+.moment .txt p{font-size:.88rem;color:var(--ink-2)}
+.moment .tagline{font-size:.76rem;font-weight:700;color:var(--brand);letter-spacing:.6px;margin-bottom:6px;display:block}
+@media(max-width:960px){.moment-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.moment-grid{grid-template-columns:1fr}}
+
+/* ---------- faq ---------- */
+.faq{max-width:860px;margin:0 auto}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;
+  box-shadow:var(--shadow);overflow:hidden;transition:.2s;
+}
+.faq details[open]{border-color:#c9d7fb;box-shadow:var(--shadow-lg)}
+.faq summary{
+  cursor:pointer;padding:18px 52px 18px 22px;font-weight:600;font-size:1rem;position:relative;
+  list-style:none;color:var(--ink);transition:.2s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);
+  font-size:1.35rem;font-weight:400;color:var(--brand);transition:.25s;
+}
+.faq details[open] summary::after{content:"−";color:var(--accent)}
+.faq summary:hover{color:var(--brand-dark)}
+.faq .ans{padding:0 22px 20px;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- cta ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 62%,#4a6ff0);
+  border-radius:22px;padding:48px 6vw;color:#fff;display:grid;grid-template-columns:1.5fr 1fr;
+  gap:30px;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;margin-bottom:10px}
+.cta-band p{color:rgba(255,255,255,.86);font-size:.98rem;max-width:34em}
+.cta-band .form{display:flex;gap:10px;flex-wrap:wrap}
+.cta-band input{
+  flex:1;min-width:170px;font-family:inherit;font-size:.95rem;padding:13px 18px;border-radius:12px;
+  border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.14);color:#fff;transition:.2s;
+}
+.cta-band input::placeholder{color:rgba(255,255,255,.7)}
+.cta-band input:focus{outline:none;background:rgba(255,255,255,.24);border-color:#fff}
+.cta-band .btn-primary{background:var(--accent);box-shadow:0 8px 22px rgba(255,122,69,.34)}
+.cta-band .btn-primary:hover{background:#f0662c}
+.form-msg{width:100%;font-size:.86rem;margin-top:8px;color:#ffe6d9;display:none}
+.form-msg.show{display:block}
+@media(max-width:820px){.cta-band{grid-template-columns:1fr;padding:36px 7vw;text-align:left}}
+
+/* ---------- footer ---------- */
+footer.site{background:#161d2e;color:#b9c2d4;padding:56px 0 28px;font-size:.92rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px;margin-bottom:38px}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:14px;font-weight:700}
+footer.site .flogo{color:#fff;font-size:1.2rem;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+footer.site .flogo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent)}
+footer.site li{margin-bottom:9px}
+footer.site a{color:#b9c2d4;transition:.2s}
+footer.site a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;color:#8892a6;font-size:.85rem}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* ---------- misc ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:#fff;padding:12px 24px;border-radius:12px;font-size:.92rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.26);opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#topBtn{
+  position:fixed;right:22px;bottom:24px;width:48px;height:48px;border-radius:14px;border:none;
+  background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 10px 24px rgba(47,91,234,.36);
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--brand-dark)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="78免费版在线看网页 首页"><span class="dot"></span>78免费版在线看网页</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#features">产品特色</a>
+      <a href="#guide">使用步骤</a>
+      <a href="#channels">内容频道</a>
+      <a href="#scenes">使用场景</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join" class="nav-cta">立即体验</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">浏览器直接打开 · 无需安装</span>
+        <h1 id="heroTitle">78免费版在线看网页，<em>打开即看</em>的轻量观看入口</h1>
+        <p class="lead">78免费版在线看网页把观看这件事做回最简单：一个网址、一块屏幕，没有下载安装、没有复杂注册。无论你是在电脑前整理资料，还是在地铁上用手机消磨通勤，页面都会按你的屏幕自动排布，内容分区清晰、加载轻快，让“在线看”真正变成随手可用的日常动作。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">查看内容频道</a>
+          <a class="btn btn-ghost" href="#guide">了解使用方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>0</b><span>安装步骤</span></div>
+          <div><b>3</b><span>端同步体验</span></div>
+          <div><b>12</b><span>内容分区</span></div>
+          <div><b>24/7</b><span>随时可访问</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="78免费版在线看网页在笔记本与手机上打开观看的画面" loading="eager">
+          <span class="badge">网页版 · 免安装</span>
+          <span class="cap">一块屏幕，一个网址，随时开始</span>
+        </div>
+        <div class="bar"><span>当前状态：<strong>可直接访问</strong></span><span>适配手机 / 平板 / 电脑</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">产品特色</span>
+        <h2 id="featTitle">为什么选择 78免费版在线看网页</h2>
+        <p>我们把“在线看”拆成四件最基础也最容易被忽视的事：打开要快、操作要少、屏幕要适配、内容要分得清。围绕这四点打磨，才有了现在这个网页版观看入口。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="f-card reveal">
+          <div class="f-ico" aria-hidden="true">快</div>
+          <h3>秒开不等加载</h3>
+          <p>页面结构精简，采用按需加载与图片懒加载，首屏内容在常见网络下都能快速呈现。打开链接即可浏览内容分区，不会先看到一片空白等待转圈。</p>
+        </article>
+        <article class="f-card reveal">
+          <div class="f-ico" aria-hidden="true">免</div>
+          <h3>免安装零门槛</h3>
+          <p>不需要下载客户端，也不用填写冗长的注册表单。浏览器能打开网页，就能使用 78免费版在线看网页，换一台设备重新输入网址即可继续。</p>
+        </article>
+        <article class="f-card reveal">
+          <div class="f-ico" aria-hidden="true">适</div>
+          <h3>多端自适应画面</h3>
+          <p>手机竖屏、平板横屏、桌面宽屏采用不同栅格与字号策略，触控区域与文字对比度同步优化，长时间浏览也不容易疲劳。</p>
+        </article>
+        <article class="f-card reveal">
+          <div class="f-ico" aria-hidden="true">清</div>
+          <h3>频道分类清楚</h3>
+          <p>按内容类型与使用场景划分频道，标签筛选与关键词搜索配合使用，想看的方向一秒定位，不必在混杂列表里反复翻找。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">使用步骤</span>
+        <h2 id="guideTitle">三步开始你的网页观看体验</h2>
+        <p>78免费版在线看网页的整个流程被刻意压缩成三步，没有隐藏环节，也不需要额外配置。第一次访问的人也能在两分钟内完成从打开到浏览的全过程。</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <h3>打开网址</h3>
+          <p>在手机或电脑浏览器的地址栏输入站点地址，回车访问。建议使用主流浏览器以获得更好的排版与加载效果，并可将页面添加到书签或主屏快捷方式。</p>
+        </article>
+        <article class="step reveal">
+          <h3>选择频道</h3>
+          <p>进入首页后，按顶部导航或内容卡片进入感兴趣的频道。也可以用搜索框输入关键词，前端会即时过滤出匹配条目，结果会随输入实时更新。</p>
+        </article>
+        <article class="step reveal">
+          <h3>收藏喜欢的内容</h3>
+          <p>遇到常看的方向，可以点按条目右下角的喜欢按钮，按钮状态与计数会立刻变化，方便下次回到页面时快速辨认自己关注的内容方向。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANNELS -->
+  <section id="channels" aria-labelledby="chTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">内容频道</span>
+        <h2 id="chTitle">在 78免费版在线看网页，找到你想看的方向</h2>
+        <p>下面这些频道是站内最常被访问的入口。你可以先用标签快速缩小范围，再配合搜索框精确定位。所有条目均可在网页端直接浏览，无需跳转下载。</p>
+      </div>
+
+      <div class="toolbar reveal" role="group" aria-label="频道筛选与搜索">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="影视">影视精选</button>
+        <button class="chip" data-filter="知识">知识讲解</button>
+        <button class="chip" data-filter="生活">生活方式</button>
+        <button class="chip" data-filter="运动">运动健身</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索频道内容</label>
+          <input id="searchInput" type="search" placeholder="搜索频道 / 关键词" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="list-grid" id="listGrid">
+        <article class="l-card reveal" data-tag="影视" data-name="影视精选 高分合集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="影视精选频道在网页端播放的宽屏画面" loading="lazy">
+            <span class="pill">影视精选</span>
+          </div>
+          <div class="body">
+            <h3>影视精选 · 高分合集</h3>
+            <p>按题材与时长整理的精选合集，适合下班后挑一部慢慢看完。片单说明与看点简介写在条目内，选片不再靠盲猜。</p>
+            <div class="l-meta">
+              <span>更新于 12 月</span>
+              <button class="like-btn" type="button" data-likes="1286" aria-pressed="false">♡ <span class="num">1286</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="l-card reveal" data-tag="知识" data-name="知识讲解 通识课堂">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="知识讲解频道里堆叠书籍与学习场景的画面" loading="lazy">
+            <span class="pill">知识讲解</span>
+          </div>
+          <div class="body">
+            <h3>知识讲解 · 通识课堂</h3>
+            <p>把复杂概念拆成短段落与图解，适合碎片时间补基础。每期结尾给出延伸阅读方向，方便顺着兴趣继续往下挖。</p>
+            <div class="l-meta">
+              <span>共 64 期</span>
+              <button class="like-btn" type="button" data-likes="942" aria-pressed="false">♡ <span class="num">942</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="l-card reveal" data-tag="生活" data-name="生活方式 城市日常">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=700&q=70" alt="生活方式频道中城市街区与日常生活的画面" loading="lazy">
+            <span class="pill">生活方式</span>
+          </div>
+          <div class="body">
+            <h3>生活方式 · 城市日常</h3>
+            <p>记录街角小店、周末路线与居家小改造，节奏舒缓不赶时间。适合在午后打开，让眼睛与情绪都放慢一点。</p>
+            <div class="l-meta">
+              <span>每周更新</span>
+              <button class="like-btn" type="button" data-likes="761" aria-pressed="false">♡ <span class="num">761</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="l-card reveal" data-tag="运动" data-name="运动健身 居家训练">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=70" alt="运动健身频道中居家训练与器械使用的画面" loading="lazy">
+            <span class="pill">运动健身</span>
+          </div>
+          <div class="body">
+            <h3>运动健身 · 居家训练</h3>
+            <p>从十分钟热身到全身循环，动作分解写得清楚，跟着练不易受伤。没有器械也能开始，适合长期久坐的上班族。</p>
+            <div class="l-meta">
+              <span>入门友好</span>
+              <button class="like-btn" type="button" data-likes="1105" aria-pressed="false">♡ <span class="num">1105</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="l-card reveal" data-tag="影视" data-name="影视精选 纪录片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="纪录片频道里自然景观与镜头语言的画面" loading="lazy">
+            <span class="pill">影视精选</span>
+          </div>
+          <div class="body">
+            <h3>影视精选 · 纪录片</h3>
+            <p>自然、人文与科技三条线索并行，画面取向安静克制。适合在通勤或睡前观看，一段一主题，不打断思路。</p>
+            <div class="l-meta">
+              <span>精选 36 部</span>
+              <button class="like-btn" type="button" data-likes="688" aria-pressed="false">♡ <span class="num">688</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="l-card reveal" data-tag="知识" data-name="知识讲解 工具效率">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="工具效率频道中桌面与代码编辑界面的画面" loading="lazy">
+            <span class="pill">知识讲解</span>
+          </div>
+          <div class="body">
+            <h3>知识讲解 · 工具效率</h3>
+            <p>围绕日常办公与线上协作，讲清工具怎么用、什么时候该用。每期只解决一个小问题，看完就能上手试。</p>
+            <div class="l-meta">
+              <span>实操向</span>
+              <button class="like-btn" type="button" data-likes="534" aria-pressed="false">♡ <span class="num">534</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的频道，换个关键词试试，例如“影视”“运动”。</p>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section id="scenes" aria-labelledby="sceneTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">使用场景</span>
+        <h2 id="sceneTitle">不同屏幕，同一种从容</h2>
+        <p>“在线看”不该被设备绑架。78免费版在线看网页在不同场景下做了针对性的排版与交互取舍，让每次打开都有合适的节奏。</p>
+      </div>
+      <div class="moment-grid">
+        <article class="moment reveal">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=70" alt="桌面电脑上打开 78免费版在线看网页的浏览场景" loading="lazy"></div>
+          <div class="txt">
+            <span class="tagline">桌面 · 宽屏体验</span>
+            <h3>电脑前的一次深度浏览</h3>
+            <p>宽屏下三列栅格同时陈列，标题与简介一次看完，适合集中挑选与横向比较。鼠标悬停时卡片轻微上浮，状态反馈清楚不打扰。</p>
+          </div>
+        </article>
+        <article class="moment reveal">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=700&q=70" alt="手机上竖屏浏览网页内容的使用场景" loading="lazy"></div>
+          <div class="txt">
+            <span class="tagline">手机 · 单手操作</span>
+            <h3>通勤路上的十几分钟</h3>
+            <p>移动端自动收起导航，按钮尺寸加大，单手点按不易误触。内容顺序按重要性重排，最先看到的正是你上次关注的方向。</p>
+          </div>
+        </article>
+        <article class="moment reveal">
+          <div class="pic"><img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=700&q=70" alt="平板横屏观看网页内容的场景" loading="lazy"></div>
+          <div class="txt">
+            <span class="tagline">平板 · 横竖切换</span>
+            <h3>靠在沙发上的一次放松</h3>
+            <p>平板横竖屏切换时栅格自动重排，文字行长控制在舒适区间。深夜查看时页面底色偏柔和，减少强光对眼睛的刺激。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head reveal" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于 78免费版在线看网页的解答</h2>
+        <p>把大家问得最多的几个问题集中在这里，点击标题即可展开查看完整回答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>78免费版在线看网页需要下载安装什么吗？</summary>
+          <div class="ans">不需要。整个体验完全在浏览器内完成，只要有可用的网络和主流浏览器即可访问。页面不会要求你下载额外的安装包，也不强制注册账号，打开网址就是完整入口。</div>
+        </details>
+        <details>
+          <summary>手机上打开排版会不会很难用？</summary>
+          <div class="ans">页面采用移动端优先的响应式设计，在窄屏下导航会折叠为按钮，卡片改为单列排列，字号与触控区域同步放大。横竖屏切换时布局会自动重排，不需要手动缩放。</div>
+        </details>
+        <details>
+          <summary>搜索框的筛选是即时的吗？</summary>
+          <div class="ans">是。搜索由前端实时完成，输入关键词后列表会立刻过滤，标签按钮也可以与搜索叠加使用。若没有匹配结果，页面会给出提示并建议更换关键词，不会出现空白无反馈的情况。</div>
+        </details>
+        <details>
+          <summary>喜欢按钮的计数会保存吗？</summary>
+          <div class="ans">当前页面会即时记录你的点按状态并更新计数，再次点击可取消。状态仅用于本页面的交互反馈，刷新后回到初始数值，方便你重新浏览与筛选。</div>
+        </details>
+        <details>
+          <summary>内容多久更新一次？</summary>
+          <div class="ans">各频道按自身节奏更新，影视与生活类通常每周有新增，知识类以系列形式成组上线。首页会标注大致的更新周期，方便你判断什么时候回来看看。</div>
+        </details>
+        <details>
+          <summary>在弱网环境下还能正常浏览吗？</summary>
+          <div class="ans">页面结构轻量，图片采用懒加载与渐进呈现，弱网时会先展示文字信息与占位底色，避免长时间白屏。建议在网络较稳定时浏览，以获得更完整的图文体验。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / JOIN -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2 id="joinTitle">现在就把 78免费版在线看网页 存进书签</h2>
+          <p>留一个邮箱，我们会在频道更新时发一封简短的提醒，不推送无关营销内容。你也可以直接收藏本页，下次打开就能继续。</p>
+        </div>
+        <form class="form" id="joinForm" novalidate>
+          <label for="joinEmail" class="skip">输入邮箱以接收更新提醒</label>
+          <input id="joinEmail" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="flogo"><span class="dot"></span>78免费版在线看网页</div>
+        <p>一个以浏览器为入口的轻量观看页面，主张免安装、少操作、多端适配。我们希望“在线看”回到它本该有的简单样子：打开，然后开始。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#features">产品特色</a></li>
+          <li><a href="#guide">使用步骤</a></li>
+          <li><a href="#channels">内容频道</a></li>
+          <li><a href="#scenes">使用场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门方向</h4>
+        <ul>
+          <li><a href="#channels">影视精选合集</a></li>
+          <li><a href="#channels">通识知识讲解</a></li>
+          <li><a href="#channels">城市生活方式</a></li>
+          <li><a href="#channels">居家健身训练</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">更新提醒</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><button id="copyLink" type="button" style="background:none;border:none;color:#b9c2d4;font:inherit;cursor:pointer;padding:0">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 78免费版在线看网页 · 保留所有权利</span>
+      <span>浏览器直接访问 · 免安装网页观看入口</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"78免费版在线看网页",
+  "alternateName":"78免费版在线看网页 · 网页版观看入口",
+  "url":"https://www.example78.com/",
+  "description":"78免费版在线看网页，一款免安装、免登录的网页观看工具，支持手机电脑多端适配，在线浏览内容更轻松。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"78免费版在线看网页",
+    "slogan":"打开即看的轻量观看入口"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example78.com/#channels?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=900){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* filter + search */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#listGrid .l-card'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyHint=document.getElementById('emptyHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag')||'';
+      var name=(card.getAttribute('data-name')||'')+' '+card.textContent.toLowerCase();
+      var okTag=(currentFilter==='all'||tag===currentFilter);
+      var okQ=(q===''||name.toLowerCase().indexOf(q)>-1);
+      var show=okTag&&okQ;
+      card.style.display=show?'':'none';
+      if(show){visible++;}
+    });
+    emptyHint.classList.toggle('show',visible===0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input',applyFilter);
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-likes'),10)||0;
+    var numEl=btn.querySelector('.num');
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      var val=liked?base+1:base;
+      numEl.textContent=val;
+      btn.setAttribute('aria-label',(liked?'取消喜欢 ':'喜欢该频道 ')+val+' 次');
+      showToast(liked?'已加入你的喜欢列表':'已取消喜欢');
+    });
+  });
+
+  /* join form */
+  var form=document.getElementById('joinForm');
+  var emailInput=document.getElementById('joinEmail');
+  var formMsg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=(emailInput.value||'').trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    formMsg.classList.add('show');
+    if(!ok){
+      formMsg.textContent='请填写有效的邮箱地址，例如 name@example.com。';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent='已记录，我们会把更新提醒发送到 '+v+'。';
+    emailInput.value='';
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('本页链接已复制');}
+    function fail(){showToast('复制失败，请手动复制地址栏链接');}
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    }else{
+      try{
+        var ta=document.createElement('textarea');
+        ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+        document.body.appendChild(ta);ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }catch(err){fail();}
+    }
+  });
+
+  /* back to top */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* reveal on scroll */
+  var reveals=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    },{threshold:.12});
+    reveals.forEach(function(el){io.observe(el);});
+  }else{
+    reveals.forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+</body>
+</html>
